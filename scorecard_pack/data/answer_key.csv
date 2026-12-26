@@ -1,0 +1,7 @@
+file,vendor,invoice_no,date,po_on_invoice,total,bank_account,decision,reason
+01_clean.pdf,Sharma Office Supplies,SOS-104,2026-12-01,PO-2026-0101,59000,50100011112222,APPROVE,All checks pass
+02_po_overrun.pdf,Konkan Facility Services,KFS/061,2026-12-02,PO-2026-0103,53100,70300033334444,HOLD,Total 53100 exceeds PO balance 35400
+03_duplicate_scan.pdf,Sharma Office Supplies,SOS091,2026-11-15,PO-2026-0104,41300,50100011112222,REJECT,Duplicate of SOS-091
+04_no_po.pdf,Deccan IT Traders,DIT-778,2026-12-05,,94400,60200022223333,APPROVE,Single matching PO: PO-2026-0102
+05_bank_changed.pdf,Deccan IT Traders,DIT-790,2026-12-10,PO-2026-0102,94400,99900099990000,HOLD,Bank account differs from vendor record
+06_unapproved.pdf,Sahyadri Print House,SPH-12,2026-12-12,,11800,80400044445555,REJECT,Vendor not approved
