@@ -1,8 +1,5 @@
 # invoice-desk
-AI-assisted invoice processing: reads invoice PDFs, checks them against purchase orders and vendor records, and returns an explained Approve, Hold or Reject decision.
-
-# Invoice Desk
-Reads an invoice PDF, checks it against company records, and returns an explained decision: **Approve**, **Hold** or **Reject**.
+AI-assisted invoice processing: reads invoice PDFs, checks them against purchase orders and vendor records, and returns an explained **Approve**, **Hold** or **Reject** decision.
 
 ## How it works
 1. Gemini reads the invoice (text or scanned PDF).
