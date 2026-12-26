@@ -27,6 +27,8 @@ st.markdown("""<style>
 .card h3{margin:0 0 4px;padding:0;color:#1c1c1c}
 .APPROVE{background:#e7f6e7;border-color:#2e9e44}.HOLD{background:#fff4d6;border-color:#e0a100}.REJECT{background:#fde8e8;border-color:#d13b3b}
 [data-testid="stMetric"]{border:1px solid #8884;border-radius:12px;padding:12px 16px}
+[data-testid="stMetricValue"]{font-size:1.5rem}
+[data-testid="stMetricValue"] div{overflow:visible;text-overflow:clip;white-space:normal}
 .stApp{background:linear-gradient(180deg,#eef7f6 0%,#fff 60%);color:#1c1c1c}
 [data-testid="stHeader"]{background:transparent}
 .stApp p,.stApp label,.stApp li,.stApp h2,.stApp h3{color:#1c1c1c}
