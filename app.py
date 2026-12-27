@@ -55,6 +55,7 @@ st.markdown("""<style>
 .pill{display:inline-block;background:#bfe4e3;border-radius:999px;padding:10px 34px 10px 12px;font-size:2rem;font-weight:700;color:#027f7b}
 .pill i{display:inline-block;background:#027f7b;color:#fff;border-radius:999px;padding:0 18px;margin-right:16px;font-style:normal}
 [data-testid="stSidebar"][aria-expanded="true"]{width:270px!important;min-width:270px!important;max-width:270px!important}
+.st-key-card_risks .kpi,.st-key-card_workload .kpi{min-height:170px!important}
 .block-container{max-width:1300px!important}
 [class*="st-key-card"]{background:#fff;border-radius:16px!important;box-shadow:0 4px 16px #064e3b14}
 .stApp .st-key-prev button:disabled,.stApp .st-key-next button:disabled{background:#027f7b!important;opacity:.35}
