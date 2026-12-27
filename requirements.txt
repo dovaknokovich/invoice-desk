@@ -1,0 +1,7 @@
+google-genai
+streamlit
+pypdfium2
+pillow
+python-docx
+reportlab
+psycopg[binary]
