@@ -68,6 +68,8 @@ st.markdown("""<style>
 [data-testid="stCheckbox"] label > span:first-of-type,[data-testid="stCheckbox"] label > div:first-of-type:empty,
 [data-baseweb="checkbox"] > span:first-of-type{border:2px solid #027f7b!important;border-radius:5px!important;box-shadow:0 0 0 3px #027f7b22!important}
 [class*="st-key-mailrow_"]{background:#eef8f7;border:1.5px solid #7cc4c0!important;border-radius:14px!important}
+.stApp .stButton button:disabled{background:#027f7b!important;opacity:.4}
+.stApp .stButton button:disabled p{color:#fff!important}
 </style>""", unsafe_allow_html=True)
 
 LOGO = ('<svg width="{0}" height="{0}" viewBox="0 0 48 48" style="vertical-align:middle;margin-right:10px">'
