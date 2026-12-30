@@ -1,0 +1,24 @@
+po_number,vendor,items,amount_incl_tax,currency
+PO-2026-0101,Sharma Office Supplies,Office chairs x10,59000,INR
+PO-2026-0102,Deccan IT Traders,Monitors x8,94400,INR
+PO-2026-0103,Konkan Facility Services,Housekeeping Oct-Dec,106200,INR
+PO-2026-0104,Sharma Office Supplies,Desks x5,41300,INR
+PO-2026-0105,Mula Packaging,Carton boxes,118000,INR
+PO-2026-0106,Pune Electricals,LED panels,23600,INR
+PO-2026-0107,Pune Electricals,LED panels,23600,INR
+PO-2026-0201,Deccan IT Traders,Server racks,5000,USD
+PO-2026-0108,Sharma Office Supplies,Filing cabinets,47200,INR
+PO-2026-0301,Nashik Steel Works,Steel brackets,800000,INR
+PO-2026-0302,Nashik Steel Works,Aluminium sheets,200000,INR
+PO-2026-0303,Lotus Caterers,Catering services,600000,INR
+PO-2026-0304,Lotus Caterers,Office snacks,100000,INR
+PO-2026-0305,Lotus Caterers,Office snacks,100000,INR
+PO-2026-0306,Pacific Cloud Inc,Cloud subscription,30000,USD
+PO-2026-0307,Pacific Cloud Inc,Support hours,3000000,INR
+PO-2026-0308,Rhine Tools GmbH,Cutting blades,20000,EUR
+PO-2026-0309,Rhine Tools GmbH,Drill machines,4000000,INR
+PO-2026-0310,Thames Design Ltd,Design retainer,20000,GBP
+PO-2026-0311,Thames Design Ltd,Printed signage,2000000,INR
+PO-2026-0312,Osaka Components,Sensor modules,5000000,JPY
+PO-2026-0313,Gulf Logistics FZE,Freight charges,60000,AED
+PO-2026-0314,Marina Tech Pte,Software licences,2000000,INR
