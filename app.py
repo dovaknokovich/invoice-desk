@@ -347,7 +347,7 @@ AUTH = any(passwords.values())   # sign-in switches on once a password is set in
 if AUTH and "user" not in st.session_state:
     st.subheader("Sign in")
     who = st.text_input("Your name")
-    role = st.selectbox("Role", list(LEVELS))
+    role = st.selectbox("Role", [r for r in LEVELS if passwords[r]])
     typed = st.text_input("Password", type="password")
     if st.button("Sign in"):
         if who.strip() and passwords[role] and hmac.compare_digest(typed.encode(), passwords[role].encode()):
